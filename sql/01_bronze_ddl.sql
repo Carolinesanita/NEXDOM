@@ -50,7 +50,6 @@ CREATE TABLE bronze.igr (
     competencia                 TEXT,   
     competencia_beneficiario    TEXT,  
     dt_atualizacao              TEXT,
-    -- auditoria
     arquivo_origem              TEXT        DEFAULT 'pda-023-igr.csv',
     dt_carga                    TIMESTAMP   DEFAULT now()
 );
@@ -68,7 +67,6 @@ CREATE TABLE bronze.tr (
     nr_denominador              TEXT,
     cd_competencia              TEXT,  
     dt_atualizacao              TEXT,
-    -- auditoria
     arquivo_origem              TEXT        DEFAULT 'pda-048-taxa_de_resolutividade.csv',
     dt_carga                    TIMESTAMP   DEFAULT now()
 );
