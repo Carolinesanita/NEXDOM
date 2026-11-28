@@ -9,6 +9,8 @@ O que tem aqui:
 - [Relatório técnico](docs/relatorio_tecnico.docx)
 - [Insights executivos](docs/insights_executivos.docx)
 - [Painel no Power BI](dashboard/painel_ans_nexdom.pbix) (e [prints](dashboard/prints), para quem não tiver o Power BI)
+- [Pipeline de dados](pentaho): jobs e transformações do Pentaho
+- [Scripts SQL](sql) das camadas do banco
 - [Limpeza e tratamento dos dados](docs/limpeza_e_tratamento.md), com os problemas que encontrei nas bases e o que fiz com cada um
 
 ## Como montei
