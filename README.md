@@ -75,7 +75,7 @@ Três páginas:
 
 | Resumo | Panorama do mercado | Detalhe das operadoras |
 |---|---|---|
-| ![Resumo](dashboard/prints/resumo.png) | ![Panorama](dashboard/prints/panorama.png) | ![Detalhe](dashboard/prints/detalhe.png) |
+| ![Resumo](dashboard/prints/resumo.PNG) | ![Panorama](dashboard/prints/panorama.PNG) | ![Detalhe](dashboard/prints/detalhe.PNG) |
 
 ## Decisões que tomei
 
