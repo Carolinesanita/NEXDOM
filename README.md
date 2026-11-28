@@ -6,8 +6,8 @@ A ideia foi cruzar três bases abertas da ANS (cadastro de operadoras, IGR e Tax
 
 O que tem aqui:
 
-- [Relatório técnico](docs/relatorio_tecnico.pdf)
-- [Insights executivos](docs/insights_executivos.pdf)
+- [Relatório técnico](docs/relatorio_tecnico.docx)
+- [Insights executivos](docs/insights_executivos.docx)
 - [Painel no Power BI](dashboard/painel_ans_nexdom.pbix) (e [prints](dashboard/prints), para quem não tiver o Power BI)
 - [Limpeza e tratamento dos dados](docs/limpeza_e_tratamento.md), com os problemas que encontrei nas bases e o que fiz com cada um
 
